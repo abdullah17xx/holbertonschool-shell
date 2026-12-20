@@ -10,6 +10,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `0-current_working_directory` | Prints the absolute path name of the current working directory (uses `pwd`). |
 | `1-listit` | Displays the contents list of the current directory (uses `ls`). |
 | `2-bring_me_home` | Changes the working directory to the user's home directory (uses `cd`). |
+| `3-listfiles` | Displays the contents of the current directory in a long format (uses `ls -l`). |
 
 ## Usage
 
@@ -18,3 +19,4 @@ Run the scripts from this directory:
     ./0-current_working_directory
     ./1-listit
     source ./2-bring_me_home
+    ./3-listfiles
