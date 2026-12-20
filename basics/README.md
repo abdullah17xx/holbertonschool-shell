@@ -11,6 +11,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `1-listit` | Displays the contents list of the current directory (uses `ls`). |
 | `2-bring_me_home` | Changes the working directory to the user's home directory (uses `cd`). |
 | `3-listfiles` | Displays the contents of the current directory in a long format (uses `ls -l`). |
+| `4-listmorefiles` | Displays the contents of the current directory, including hidden files, in a long format (uses `ls -la`). |
 
 ## Usage
 
@@ -20,3 +21,4 @@ Run the scripts from this directory:
     ./1-listit
     source ./2-bring_me_home
     ./3-listfiles
+    ./4-listmorefiles
