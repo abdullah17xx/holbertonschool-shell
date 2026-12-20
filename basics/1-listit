@@ -1,2 +1,2 @@
-chmod +x 1-listit
-./1-listit
+#!/bin/bash
+ls
