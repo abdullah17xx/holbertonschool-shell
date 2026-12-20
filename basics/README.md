@@ -12,6 +12,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `2-bring_me_home` | Changes the working directory to the user's home directory (uses `cd`). |
 | `3-listfiles` | Displays the contents of the current directory in a long format (uses `ls -l`). |
 | `4-listmorefiles` | Displays the contents of the current directory, including hidden files, in a long format (uses `ls -la`). |
+| `5-listfilesdigitonly` | Displays the contents of the current directory in a long format, including hidden files, with user and group IDs shown numerically (uses `ls -lan`). |
 
 ## Usage
 
@@ -22,3 +23,4 @@ Run the scripts from this directory:
     source ./2-bring_me_home
     ./3-listfiles
     ./4-listmorefiles
+    ./5-listfilesdigitonly
