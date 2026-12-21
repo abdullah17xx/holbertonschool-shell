@@ -8,3 +8,4 @@ This directory contains shell scripts about users and file permissions.
 |------|-------------|
 | `0-iam_betty` | Switches the current user to the user `betty` (uses `su`). |
 | `1-who_am_i` | Prints the effective username of the current user (uses `whoami`). |
+| `2-groups` | Prints all the groups the current user is part of (uses `groups`). |
