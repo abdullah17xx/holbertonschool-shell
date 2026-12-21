@@ -18,6 +18,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `8-firstdelete` | Deletes the file `betty` located in `/tmp/my_first_directory` (uses `rm`). |
 | `9-firstdirdeletion` | Deletes the directory `my_first_directory` in the `/tmp` directory (uses `rmdir`). |
 | `10-back` | Changes the working directory to the previous one (uses `cd -`). |
+| `10-back` | Changes the working directory to the previous one (uses `cd -`). |
 
 ## Usage
 
@@ -35,4 +36,6 @@ Run the scripts from this directory:
     ./8-firstdelete
     ./9-firstdirdeletion
     source ./10-back
+    ./11-lists
     source ./10-back
+    ./11-lists
