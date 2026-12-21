@@ -14,6 +14,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `4-listmorefiles` | Displays the contents of the current directory, including hidden files, in a long format (uses `ls -la`). |
 | `5-listfilesdigitonly` | Displays the contents of the current directory in a long format, including hidden files, with user and group IDs shown numerically (uses `ls -lan`). |
 | `6-firstdirectory` | Creates a directory named `my_first_directory` in the `/tmp/` directory (uses `mkdir`). |
+| `7-movethatfile` | Moves the file `betty` from `/tmp/` to `/tmp/my_first_directory` (uses `mv`). |
 
 ## Usage
 
@@ -26,3 +27,4 @@ Run the scripts from this directory:
     ./4-listmorefiles
     ./5-listfilesdigitonly
     ./6-firstdirectory
+    ./7-movethatfile
