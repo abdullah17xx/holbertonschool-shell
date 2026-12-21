@@ -23,6 +23,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `13-symbolic_link` | Creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory (uses `ln -s`). |
 | `14-copy_html` | Copies all the HTML files from the current directory to its parent, only if they do not exist there or are newer (uses `cp -u`). |
 | `15-lets_move` | Moves all files beginning with an uppercase letter to the directory `/tmp/u` (uses `mv`). |
+| `16-clean_emacs` | Deletes all files in the current working directory that end with the character `~` (uses `rm`). |
 
 ## Usage
 
@@ -44,3 +45,4 @@ Run the scripts from this directory:
     ./13-symbolic_link
     ./14-copy_html
     ./15-lets_move
+    ./16-clean_emacs
