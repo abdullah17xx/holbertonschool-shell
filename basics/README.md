@@ -21,6 +21,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `11-lists` | Lists all files, including hidden ones, in the current directory, its parent and `/boot`, in long format (uses `ls -la`). |
 | `12-file_type` | Prints the type of the file named `iamafile` located in `/tmp` (uses `file`). |
 | `13-symbolic_link` | Creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory (uses `ln -s`). |
+| `14-copy_html` | Copies all the HTML files from the current directory to its parent, only if they do not exist there or are newer (uses `cp -u`). |
 
 ## Usage
 
@@ -40,3 +41,4 @@ Run the scripts from this directory:
     ./11-lists
     ./12-file_type
     ./13-symbolic_link
+    ./14-copy_html
