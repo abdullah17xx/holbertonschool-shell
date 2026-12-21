@@ -37,5 +37,7 @@ Run the scripts from this directory:
     ./9-firstdirdeletion
     source ./10-back
     ./11-lists
+    ./12-file_type
     source ./10-back
     ./11-lists
+    ./12-file_type
