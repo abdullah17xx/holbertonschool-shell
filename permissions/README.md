@@ -15,3 +15,4 @@ This directory contains shell scripts about users and file permissions.
 | `6-multiple_permissions` | Adds execute permission to the owner and the group owner, and read permission to other users, to the file `hello` (uses `chmod ug+x,o+r`). |
 | `7-everybody` | Adds execute permission to the owner, the group owner and the other users, to the file `hello` (uses `chmod a+x`). |
 | `8-James_Bond` | Sets the permissions of the file `hello`: no permission for the owner and the group, all permissions for other users (uses `chmod 007`). |
+| `9-John_Doe` | Sets the mode of the file `hello` to `-rwxr-x-wx` (uses `chmod 753`). |
