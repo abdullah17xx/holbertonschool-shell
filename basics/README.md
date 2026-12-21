@@ -24,6 +24,7 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `14-copy_html` | Copies all the HTML files from the current directory to its parent, only if they do not exist there or are newer (uses `cp -u`). |
 | `15-lets_move` | Moves all files beginning with an uppercase letter to the directory `/tmp/u` (uses `mv`). |
 | `16-clean_emacs` | Deletes all files in the current working directory that end with the character `~` (uses `rm`). |
+| `17-tree` | Creates the directories `welcome/`, `welcome/to/` and `welcome/to/school` in the current directory (uses `mkdir -p`). |
 
 ## Usage
 
@@ -46,3 +47,4 @@ Run the scripts from this directory:
     ./14-copy_html
     ./15-lets_move
     ./16-clean_emacs
+    ./17-tree
