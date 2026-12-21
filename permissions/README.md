@@ -12,3 +12,4 @@ This directory contains shell scripts about users and file permissions.
 | `3-new_owner` | Changes the owner of the file `hello` to the user `betty` (uses `chown`). |
 | `4-empty` | Creates an empty file called `hello` (uses `touch`). |
 | `5-execute` | Adds execute permission to the owner of the file `hello` (uses `chmod u+x`). |
+| `6-multiple_permissions` | Adds execute permission to the owner and the group owner, and read permission to other users, to the file `hello` (uses `chmod ug+x,o+r`). |
