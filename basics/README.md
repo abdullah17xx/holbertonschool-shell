@@ -19,6 +19,9 @@ Each script is written in Bash, starts with `#!/bin/bash`, and is executable.
 | `9-firstdirdeletion` | Deletes the directory `my_first_directory` in the `/tmp` directory (uses `rmdir`). |
 | `10-back` | Changes the working directory to the previous one (uses `cd -`). |
 | `10-back` | Changes the working directory to the previous one (uses `cd -`). |
+| `11-lists` | Lists all files, including hidden ones, in the current directory, its parent and `/boot`, in long format (uses `ls -la`). |
+| `12-file_type` | Prints the type of the file named `iamafile` located in `/tmp` (uses `file`). |
+| `13-symbolic_link` | Creates a symbolic link to `/bin/ls` named `__ls__` in the current working directory (uses `ln -s`). |
 
 ## Usage
 
@@ -41,3 +44,6 @@ Run the scripts from this directory:
     source ./10-back
     ./11-lists
     ./12-file_type
+    ./11-lists
+    ./12-file_type
+    ./13-symbolic_link
