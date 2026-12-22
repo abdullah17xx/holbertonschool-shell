@@ -19,3 +19,4 @@ This directory contains shell scripts about users and file permissions.
 | `10-mirror_permissions` | Sets the mode of the file `hello` the same as the mode of `olleh` (uses `chmod --reference`). |
 | `11-directories_permissions` | Adds execute permission to all subdirectories of the current directory for the owner, the group owner and all other users, without changing regular files (uses `chmod a+x */`). |
 | `12-directory_permissions` | Creates a directory called `my_dir` with permissions 751 in the working directory (uses `mkdir -m 751`). |
+| `13-change_group` | Changes the group owner to `school` for the file `hello` (uses `chgrp`). |
