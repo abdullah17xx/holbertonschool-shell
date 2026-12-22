@@ -18,3 +18,4 @@ This directory contains shell scripts about users and file permissions.
 | `9-John_Doe` | Sets the mode of the file `hello` to `-rwxr-x-wx` (uses `chmod 753`). |
 | `10-mirror_permissions` | Sets the mode of the file `hello` the same as the mode of `olleh` (uses `chmod --reference`). |
 | `11-directories_permissions` | Adds execute permission to all subdirectories of the current directory for the owner, the group owner and all other users, without changing regular files (uses `chmod a+x */`). |
+| `12-directory_permissions` | Creates a directory called `my_dir` with permissions 751 in the working directory (uses `mkdir -m 751`). |
