@@ -17,3 +17,4 @@ This directory contains shell scripts about users and file permissions.
 | `8-James_Bond` | Sets the permissions of the file `hello`: no permission for the owner and the group, all permissions for other users (uses `chmod 007`). |
 | `9-John_Doe` | Sets the mode of the file `hello` to `-rwxr-x-wx` (uses `chmod 753`). |
 | `10-mirror_permissions` | Sets the mode of the file `hello` the same as the mode of `olleh` (uses `chmod --reference`). |
+| `11-directories_permissions` | Adds execute permission to all subdirectories of the current directory for the owner, the group owner and all other users, without changing regular files (uses `chmod a+x */`). |
