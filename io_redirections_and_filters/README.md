@@ -18,3 +18,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `9-duplicate_last_line` | Duplicates the last line of the file `iacta` (uses `tail` and `>>`). |
 | `10-no_more_js` | Deletes all the regular files with a `.js` extension in the current directory and all its subfolders (uses `find`). |
 | `11-directories` | Counts the number of directories and sub-directories in the current directory, including hidden ones but excluding `.` and `..` (uses `find` and `wc`). |
+| `12-newest_files` | Displays the 10 newest files in the current directory, one per line, from the newest to the oldest (uses `ls -t` and `head`). |
