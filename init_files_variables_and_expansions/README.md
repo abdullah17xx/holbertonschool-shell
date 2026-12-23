@@ -1,6 +1,6 @@
-# variables_and_expansions
+# init_files_variables_and_expansions
 
-This directory contains shell scripts about variables and expansions.
+This directory contains shell scripts about init files, variables and expansions.
 
 ## Scripts
 
