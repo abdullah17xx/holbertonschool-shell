@@ -19,3 +19,4 @@ and writing simple shell scripts.
 
 abdullah17xx
 | `11-directories` | Counts the number of directories and sub-directories in the current directory, including hidden ones but excluding `.` and `..` (uses `find` and `wc`). |
+| `14-findthatword` | Displays the lines containing the pattern `root` from the file `/etc/passwd` (uses `grep`). |
