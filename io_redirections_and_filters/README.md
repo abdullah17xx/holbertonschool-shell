@@ -27,3 +27,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `18-letteronly` | Displays all lines of the file `/etc/ssh/sshd_config` starting with a letter, capital letters included (uses `grep`). |
 | `19-AZ` | Replaces all characters `A` and `c` from the input with `Z` and `e` respectively (uses `tr`). |
 | `20-hiago` | Removes all letters `c` and `C` from the input (uses `tr -d`). |
+| `21-reverse` | Reverses its input (uses `rev`). |
