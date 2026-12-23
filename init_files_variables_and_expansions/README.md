@@ -10,3 +10,4 @@ This directory contains shell scripts about init files, variables and expansions
 | `1-hello_you` | Prints `hello user`, where user is the current Linux user (uses `echo` and `$USER`). |
 | `2-path` | Adds `/action` to the end of the `PATH` (uses `export`). |
 | `3-paths` | Counts the number of directories in the `PATH` (uses `tr` and `grep -c`). |
+| `4-global_variables` | Lists the environment variables (uses `printenv`). |
