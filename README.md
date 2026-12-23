@@ -18,3 +18,4 @@ and writing simple shell scripts.
 ## Author
 
 abdullah17xx
+| `11-directories` | Counts the number of directories and sub-directories in the current directory, including hidden ones but excluding `.` and `..` (uses `find` and `wc`). |
