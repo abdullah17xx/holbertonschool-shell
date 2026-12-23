@@ -16,3 +16,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `7-file` | Creates a file with a very special name containing the text `Best School` followed by a new line (uses `echo` and redirection). |
 | `8-cwd_state` | Writes the result of `ls -la` into the file `ls_cwd_content`, overwriting it if it exists (uses `>`). |
 | `9-duplicate_last_line` | Duplicates the last line of the file `iacta` (uses `tail` and `>>`). |
+| `10-no_more_js` | Deletes all the regular files with a `.js` extension in the current directory and all its subfolders (uses `find`). |
