@@ -13,3 +13,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `4-lastlines` | Displays the last 10 lines of `/etc/passwd` (uses `tail`). |
 | `5-firstlines` | Displays the first 10 lines of `/etc/passwd` (uses `head`). |
 | `6-third_line` | Displays the third line of the file `iacta` (uses `head` and `tail`). |
+| `7-file` | Creates a file with a very special name containing the text `Best School` followed by a new line (uses `echo` and redirection). |
