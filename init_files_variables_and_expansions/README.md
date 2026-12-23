@@ -20,3 +20,4 @@ This directory contains shell scripts about init files, variables and expansions
 | `10-love_exponent_breath` | Displays the result of `BREATH` to the power `LOVE` (uses arithmetic expansion). |
 | `11-binary_to_decimal` | Converts the number in base 2 stored in `BINARY` to base 10 (uses arithmetic expansion). |
 | `12-combinations` | Prints all possible combinations of two lowercase letters, except `oo`, in alphabetical order (uses brace expansion, `printf` and `grep -v`). |
+| `13-print_float` | Prints the number stored in `NUM` with two decimal places (uses `printf`). |
