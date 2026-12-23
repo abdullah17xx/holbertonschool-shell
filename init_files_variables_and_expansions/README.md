@@ -15,3 +15,4 @@ This directory contains shell scripts about init files, variables and expansions
 | `6-create_local_variable` | Creates a new local variable named `BEST` with the value `School`. |
 | `6-create_local_variable` | Creates a new local variable named `BEST` with the value `School`. |
 | `7-create_global_variable` | Creates a new global variable named `BEST` with the value `School` (uses `export`). |
+| `8-true_knowledge` | Prints the result of the addition of 128 with the value stored in the environment variable `TRUEKNOWLEDGE` (uses arithmetic expansion). |
