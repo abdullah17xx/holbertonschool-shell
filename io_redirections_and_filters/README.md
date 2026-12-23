@@ -11,3 +11,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `2-hellofile` | Displays the content of the `/etc/passwd` file (uses `cat`). |
 | `3-twofiles` | Displays the content of `/etc/passwd` and `/etc/hosts` (uses `cat`). |
 | `4-lastlines` | Displays the last 10 lines of `/etc/passwd` (uses `tail`). |
+| `5-firstlines` | Displays the first 10 lines of `/etc/passwd` (uses `head`). |
