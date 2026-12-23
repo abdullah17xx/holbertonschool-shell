@@ -28,3 +28,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `19-AZ` | Replaces all characters `A` and `c` from the input with `Z` and `e` respectively (uses `tr`). |
 | `20-hiago` | Removes all letters `c` and `C` from the input (uses `tr -d`). |
 | `21-reverse` | Reverses its input (uses `rev`). |
+| `22-users_and_homes` | Displays all users and their home directories, sorted by users, based on `/etc/passwd` (uses `cut` and `sort`). |
