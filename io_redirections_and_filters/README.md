@@ -25,3 +25,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `16-whatsnext` | Displays lines containing the pattern `root` and 3 lines after them in the file `/etc/passwd` (uses `grep -A`). |
 | `17-hidethisword` | Displays all the lines in the file `/etc/passwd` that do not contain the pattern `bin` (uses `grep -v`). |
 | `18-letteronly` | Displays all lines of the file `/etc/ssh/sshd_config` starting with a letter, capital letters included (uses `grep`). |
+| `19-AZ` | Replaces all characters `A` and `c` from the input with `Z` and `e` respectively (uses `tr`). |
