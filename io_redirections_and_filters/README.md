@@ -14,3 +14,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `5-firstlines` | Displays the first 10 lines of `/etc/passwd` (uses `head`). |
 | `6-third_line` | Displays the third line of the file `iacta` (uses `head` and `tail`). |
 | `7-file` | Creates a file with a very special name containing the text `Best School` followed by a new line (uses `echo` and redirection). |
+| `8-cwd_state` | Writes the result of `ls -la` into the file `ls_cwd_content`, overwriting it if it exists (uses `>`). |
