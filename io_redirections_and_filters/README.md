@@ -21,3 +21,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `12-newest_files` | Displays the 10 newest files in the current directory, one per line, from the newest to the oldest (uses `ls -t` and `head`). |
 | `13-unique` | Takes a list of words as input and prints only the words that appear exactly once, sorted (uses `sort` and `uniq -u`). |
 | `14-findthatword` | Displays the lines containing the pattern `root` from the file `/etc/passwd` (uses `grep`). |
+| `15-countthatword` | Displays the number of lines that contain the pattern `bin` in the file `/etc/passwd` (uses `grep -c`). |
