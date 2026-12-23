@@ -19,3 +19,4 @@ This directory contains shell scripts about I/O redirections and filters.
 | `10-no_more_js` | Deletes all the regular files with a `.js` extension in the current directory and all its subfolders (uses `find`). |
 | `11-directories` | Counts the number of directories and sub-directories in the current directory, including hidden ones but excluding `.` and `..` (uses `find` and `wc`). |
 | `12-newest_files` | Displays the 10 newest files in the current directory, one per line, from the newest to the oldest (uses `ls -t` and `head`). |
+| `13-unique` | Takes a list of words as input and prints only the words that appear exactly once, sorted (uses `sort` and `uniq -u`). |
