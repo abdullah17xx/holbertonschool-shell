@@ -13,3 +13,4 @@ This directory contains shell scripts about init files, variables and expansions
 | `4-global_variables` | Lists the environment variables (uses `printenv`). |
 | `5-local_variables` | Lists all local variables, environment variables and functions (uses `set`). |
 | `6-create_local_variable` | Creates a new local variable named `BEST` with the value `School`. |
+| `6-create_local_variable` | Creates a new local variable named `BEST` with the value `School`. |
